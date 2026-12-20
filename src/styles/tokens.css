@@ -1,0 +1,68 @@
+:root {
+  /* Ink & surfaces */
+  --ink-950: #06161c;
+  --ink-900: #0a1f27;
+  --ink-850: #0d2730;
+  --ink-800: #12323c;
+  --ink-700: #1b424d;
+  --ink-600: #2a5761;
+
+  /* Signal palette */
+  --cyan-600: #0d8fa9;
+  --cyan-500: #10aec9;
+  --cyan-400: #20c4dd;
+  --cyan-300: #6bdceb;
+  --cyan-200: #a8edf5;
+  --cyan-100: #d9f6f9;
+  --sky-300: #9bdae4;
+  --sky-200: #b7e5ec;
+  --sky-100: #d3f0f4;
+
+  --paper: #f8f4e9;
+  --paper-2: #f1ecdd;
+  --paper-3: #e8e0cb;
+  --paper-4: #d9cfb4;
+
+  --blue: #1779c8;
+  --blue-bright: #2797e2;
+  --blue-deep: #0d5b9a;
+  --red: #d84532;
+  --red-bright: #ea5a43;
+  --red-deep: #ad2d20;
+  --amber: #e9b33c;
+  --amber-deep: #a97816;
+  --green: #2c8a67;
+
+  --text: #0f262d;
+  --text-soft: #344f56;
+  --muted: #60777c;
+  --faint: #8a9b9d;
+  --on-ink: #f4eedf;
+  --on-ink-soft: rgba(244, 238, 223, 0.68);
+  --on-ink-faint: rgba(244, 238, 223, 0.4);
+
+  --line: rgba(10, 36, 43, 0.16);
+  --line-strong: rgba(10, 36, 43, 0.4);
+  --line-ink: rgba(4, 24, 30, 0.85);
+  --line-cyan: rgba(32, 196, 221, 0.28);
+
+  --focus: #0b6e99;
+  --focus-on-ink: #6bdceb;
+
+  /* Typography */
+  --font-display: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --font-sans: "Noto Sans SC", "Microsoft YaHei UI", "Microsoft YaHei", "PingFang SC", sans-serif;
+  --font-cond: "Bahnschrift", "DIN Alternate", "Arial Narrow", "Helvetica Neue", sans-serif;
+  --font-mono: "Cascadia Mono", "Consolas", "SFMono-Regular", "Menlo", monospace;
+
+  /* Geometry */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 7px;
+  --radius-lg: 12px;
+  --header-h: 64px;
+  --page-pad: clamp(14px, 2vw, 28px);
+  --shadow-paper: 0 1px 0 rgba(255, 255, 255, 0.7) inset, 0 18px 36px -24px rgba(4, 26, 33, 0.55), 0 2px 0 rgba(9, 31, 38, 0.16);
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.65) inset, 0 14px 26px -22px rgba(4, 26, 33, 0.6);
+  --shadow-pop: 0 24px 60px -20px rgba(3, 20, 26, 0.65), 0 0 0 1px rgba(5, 26, 32, 0.15);
+}
